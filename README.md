@@ -5,7 +5,7 @@
 <h1 align="center">Kala Player</h1>
 
 <p align="center">
-  A free, offline video player for Android with an MX Player style interface.<br>
+  A free, offline video player for Android with a clean, gesture-based interface.<br>
   No ads. No account. No internet permission.
 </p>
 
