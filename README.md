@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">Kala Player</h1>
+<img width="2172" height="724" alt="banner" src="https://github.com/user-attachments/assets/58212be7-dad1-4b98-a5fe-319b824e4a17" />
 
 <p align="center">
   A free, offline video player for Android with a clean, gesture-based interface.<br>
