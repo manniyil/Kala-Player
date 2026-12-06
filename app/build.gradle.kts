@@ -18,8 +18,8 @@ android {
         applicationId = "dev.kala.player"
         minSdk = 26
         targetSdk = 34
-        versionCode = 10
-        versionName = "3.2"
+        versionCode = 1
+        versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += listOf("arm64-v8a") }
     }

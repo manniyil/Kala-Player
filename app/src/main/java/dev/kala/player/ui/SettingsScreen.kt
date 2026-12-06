@@ -22,6 +22,7 @@ import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -40,6 +41,8 @@ import kotlinx.coroutines.launch
 
 @Composable
 fun SettingsScreen(vm: LibraryViewModel) {
+    val appContext = LocalContext.current
+    val versionName = remember { runCatching { appContext.packageManager.getPackageInfo(appContext.packageName, 0).versionName }.getOrNull() ?: "" }
     val prefs by vm.prefsState.collectAsState()
     val scope = rememberCoroutineScope()
     var showAbout by remember { mutableStateOf(false) }
@@ -83,7 +86,7 @@ fun SettingsScreen(vm: LibraryViewModel) {
         Row(Modifier.fillMaxWidth().clickable { showAbout = true }.padding(horizontal = 20.dp, vertical = 14.dp)) {
             Column {
                 Text("Kala Player", color = KalaText, fontSize = 16.sp)
-                Text("Version 1.0 - offline video player", color = KalaText2, fontSize = 13.sp)
+                Text("Version $versionName - offline video player", color = KalaText2, fontSize = 13.sp)
             }
         }
     }
@@ -91,7 +94,7 @@ fun SettingsScreen(vm: LibraryViewModel) {
     if (showAbout) {
         AlertDialog(
             onDismissRequest = { showAbout = false },
-            title = { Text("Kala Player 1.0") },
+            title = { Text("Kala Player $versionName") },
             text = {
                 Text(
                     "Offline video player. No account, no ads, no internet permission.\n\n" +

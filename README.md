@@ -1,9 +1,10 @@
+<img width="2172" height="724" alt="banner" src="https://github.com/user-attachments/assets/58212be7-dad1-4b98-a5fe-319b824e4a17" />
+
 <p align="center">
   <img src="docs/icon.png" width="128" alt="Kala Player icon">
 </p>
 
 <h1 align="center">Kala Player</h1>
-<img width="2172" height="724" alt="banner" src="https://github.com/user-attachments/assets/58212be7-dad1-4b98-a5fe-319b824e4a17" />
 
 <p align="center">
   A free, offline video player for Android with a clean, gesture-based interface.<br>
@@ -24,15 +25,7 @@
 
 It plays the videos already on your phone, fast, with controls that stay out of the way. Tap to show or hide them, double-tap to seek, and everything works with no sign-in and no network.
 
-Current version: **3.2** (package `dev.kala.player`)
-
-## Screenshots
-
-> Add your own screenshots to `screenshots/` and replace this note.
-
-| Library | Player |
-|---|---|
-| ![Library](screenshots/library.png) | ![Player](screenshots/player.png) |
+Current version: **1.0.0** (package `dev.kala.player`)
 
 ## Features
 
@@ -55,7 +48,7 @@ Current version: **3.2** (package `dev.kala.player`)
 
 Requires Android 8.0 (API 26) or newer on a 64-bit ARM (arm64-v8a) phone.
 
-Check the download: compare `sha256sum <apk file>` with the SHA-256 listed in the release notes.
+Check the download: compare the output of `sha256sum KalaPlayer-*.apk` with the SHA-256 listed in the release notes.
 
 ## Privacy
 

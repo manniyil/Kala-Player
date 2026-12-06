@@ -851,7 +851,7 @@ fun PlayerScreen(vm: LibraryViewModel, videos: List<VideoItem>, startIndex: Int,
                         }
                     }
                 }
-                // Tool row: plain icons, MX style
+                // Tool row: plain icons
                 Row(Modifier.fillMaxWidth().padding(top = 6.dp, start = 20.dp), horizontalArrangement = Arrangement.spacedBy(28.dp), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = { toggleSoundEnhance(); interact() }) {
                         Box(
@@ -960,7 +960,7 @@ fun PlayerScreen(vm: LibraryViewModel, videos: List<VideoItem>, startIndex: Int,
             }
         }
 
-        // Audio track panel (MX-style right panel)
+        // Audio track panel (right-side panel)
         if (showAudioPanel && !inPip && !locked) {
             Box(Modifier.fillMaxSize()) {
                 Box(Modifier.fillMaxSize().clickable { showAudioPanel = false })
